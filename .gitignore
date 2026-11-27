@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.sqlite3
+*.sqlite3-*
+storage_data.json
+warehouse_data.json
+shelf_numbers.json
+entry.json
+max_cells.json
